@@ -1,0 +1,1 @@
+Welcome to the magneto-freelance-back wiki! Feel free to browse throughout pages to understand the content of this Sprint.
